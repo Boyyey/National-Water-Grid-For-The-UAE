@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/uae_network.schema.json",
+  "type": "object",
+  "required": ["cities", "plants", "pipelines"],
+  "properties": {
+    "cities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "lat", "lon", "population"],
+        "properties": {
+          "id": {"type": "string"},
+          "name": {"type": "string"},
+          "lat": {"type": "number"},
+          "lon": {"type": "number"},
+          "population": {"type": "integer", "minimum": 0}
+        }
+      }
+    },
+    "plants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "city_id", "capacity_m3_per_h"],
+        "properties": {
+          "id": {"type": "string"},
+          "type": {"type": "string", "enum": ["desal", "reuse", "surface", "groundwater"]},
+          "city_id": {"type": "string"},
+          "capacity_m3_per_h": {"type": "number", "minimum": 0}
+        }
+      }
+    },
+    "pipelines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source", "target", "capacity_m3_per_h"],
+        "properties": {
+          "source": {"type": "string"},
+          "target": {"type": "string"},
+          "capacity_m3_per_h": {"type": "number", "minimum": 0},
+          "length_km": {"type": "number", "minimum": 0}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+# Provider datasets (illustrative placeholders)
+providers:
+  - { id: ADSW, name: "Abu Dhabi Sustainable Water", desal_emissions_kgco2_m3: 1.0, reuse_emissions_kgco2_m3: 0.2, energy_cost_usd_per_kwh: 0.12 }
+  - { id: EWEC, name: "Emirates Water & Electricity Co.", desal_emissions_kgco2_m3: 0.9, reuse_emissions_kgco2_m3: 0.18, energy_cost_usd_per_kwh: 0.11 }
+  - { id: DEWA, name: "Dubai Electricity & Water Authority", desal_emissions_kgco2_m3: 0.95, reuse_emissions_kgco2_m3: 0.22, energy_cost_usd_per_kwh: 0.13 }
+  - { id: SEWA, name: "Sharjah Electricity, Water & Gas", desal_emissions_kgco2_m3: 1.05, reuse_emissions_kgco2_m3: 0.25, energy_cost_usd_per_kwh: 0.12 }
+
+assignments:
+  # Assign cities/plants to providers (ids from uae_network.yaml)
+  cities:
+    DXB: DEWA
+    AUH: ADSW
+    SHJ: SEWA
+    AJM: SEWA
+    RAK: EWEC
+    UAQ: SEWA
+    FJR: EWEC
+  plants:
+    JEBEL_ALI: DEWA
+    TAWEELAH: ADSW
+    FUJAIRAH2: EWEC
+    SHJ_STP: SEWA

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/providers.schema.json",
+  "type": "object",
+  "required": ["providers"],
+  "properties": {
+    "providers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "desal_emissions_kgco2_m3", "reuse_emissions_kgco2_m3", "energy_cost_usd_per_kwh"],
+        "properties": {
+          "id": {"type": "string"},
+          "name": {"type": "string"},
+          "desal_emissions_kgco2_m3": {"type": "number", "minimum": 0},
+          "reuse_emissions_kgco2_m3": {"type": "number", "minimum": 0},
+          "energy_cost_usd_per_kwh": {"type": "number", "minimum": 0}
+        }
+      }
+    },
+    "assignments": {
+      "type": "object",
+      "properties": {
+        "cities": {"type": "object"},
+        "plants": {"type": "object"}
+      }
+    }
+  }
+}

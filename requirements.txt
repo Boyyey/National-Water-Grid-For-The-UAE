@@ -1,0 +1,18 @@
+streamlit==1.36.0
+numpy==1.26.4
+pandas==2.2.2
+networkx==3.3
+gymnasium==0.29.1
+stable-baselines3==2.3.2
+torch==2.3.1
+matplotlib==3.9.0
+pyyaml==6.0.2
+pyarrow==16.1.0
+geopy==2.4.1
+# Optional (GIS)
+geopandas==0.14.4
+shapely==2.0.4
+fiona==1.9.6
+# Optional (EPANET via WNTR)
+wntr==0.5.0
+jsonschema==4.23.0

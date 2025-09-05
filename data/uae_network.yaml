@@ -1,0 +1,24 @@
+# Minimal illustrative UAE water network (not official data). Extend with real sources.
+cities:
+  - { id: DXB, name: Dubai, lat: 25.2048, lon: 55.2708, population: 3500000 }
+  - { id: AUH, name: Abu Dhabi, lat: 24.4539, lon: 54.3773, population: 2900000 }
+  - { id: SHJ, name: Sharjah, lat: 25.3463, lon: 55.4209, population: 1800000 }
+  - { id: AJM, name: Ajman, lat: 25.4052, lon: 55.5136, population: 540000 }
+  - { id: RAK, name: Ras Al Khaimah, lat: 25.8007, lon: 55.9762, population: 450000 }
+  - { id: UAQ, name: Umm Al Quwain, lat: 25.5647, lon: 55.5552, population: 340000 }
+  - { id: FJR, name: Fujairah, lat: 25.1288, lon: 56.3265, population: 300000 }
+
+plants:
+  - { id: JEBEL_ALI, type: desal, city_id: DXB, capacity_m3_per_h: 120000 }
+  - { id: TAWEELAH, type: desal, city_id: AUH, capacity_m3_per_h: 150000 }
+  - { id: FUJAIRAH2, type: desal, city_id: FJR, capacity_m3_per_h: 90000 }
+  - { id: SHJ_STP, type: reuse, city_id: SHJ, capacity_m3_per_h: 20000 }
+
+pipelines:
+  - { source: TAWEELAH, target: AUH, capacity_m3_per_h: 150000, length_km: 20 }
+  - { source: JEBEL_ALI, target: DXB, capacity_m3_per_h: 120000, length_km: 10 }
+  - { source: FUJAIRAH2, target: FJR, capacity_m3_per_h: 90000, length_km: 8 }
+  - { source: JEBEL_ALI, target: SHJ, capacity_m3_per_h: 50000, length_km: 35 }
+  - { source: SHJ, target: AJM, capacity_m3_per_h: 15000, length_km: 12 }
+  - { source: SHJ, target: UAQ, capacity_m3_per_h: 12000, length_km: 25 }
+  - { source: FJR, target: RAK, capacity_m3_per_h: 10000, length_km: 45 }

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/plant_specs.schema.json",
+  "type": "object",
+  "required": ["plants"],
+  "properties": {
+    "plants": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["type", "sec_kwh_m3_nominal"],
+        "properties": {
+          "type": {"type": "string"},
+          "sec_kwh_m3_nominal": {"type": "number", "minimum": 0},
+          "fuel_mix": {"type": "object"},
+          "emissions_kgco2_per_kwh": {"type": "object"}
+        }
+      }
+    }
+  }
+}

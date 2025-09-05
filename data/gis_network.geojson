@@ -1,0 +1,15 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"id": "JEBEL_ALI_DXB", "capacity_m3ph": 120000},
+      "geometry": {"type": "LineString", "coordinates": [[55.119, 25.011],[55.271,25.205]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"id": "TAWEELAH_AUH", "capacity_m3ph": 150000},
+      "geometry": {"type": "LineString", "coordinates": [[54.602,24.510],[54.377,24.454]]}
+    }
+  ]
+}

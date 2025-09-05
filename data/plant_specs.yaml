@@ -1,0 +1,35 @@
+plants:
+  JEBEL_ALI:
+    type: desal
+    sec_kwh_m3_nominal: 3.7
+    fuel_mix:
+      gas: 0.8
+      solar: 0.2
+    emissions_kgco2_per_kwh:
+      gas: 0.45
+      solar: 0.05
+  TAWEELAH:
+    type: desal
+    sec_kwh_m3_nominal: 3.6
+    fuel_mix:
+      gas: 0.7
+      solar: 0.3
+    emissions_kgco2_per_kwh:
+      gas: 0.45
+      solar: 0.05
+  FUJAIRAH2:
+    type: desal
+    sec_kwh_m3_nominal: 3.9
+    fuel_mix:
+      gas: 0.9
+      solar: 0.1
+    emissions_kgco2_per_kwh:
+      gas: 0.45
+      solar: 0.05
+  SHJ_STP:
+    type: reuse
+    sec_kwh_m3_nominal: 0.7
+    fuel_mix:
+      grid: 1.0
+    emissions_kgco2_per_kwh:
+      grid: 0.55
