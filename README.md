@@ -1,4 +1,4 @@
-# 🌊🇦🇪 AI‑Optimized National Water Grid
+# AI‑Optimized National Water Grid
 
 A modern, end‑to‑end digital twin for the UAE’s water system with a beautiful Streamlit dashboard, real‑world data ingestion, hydraulics, and RL optimization.
 
